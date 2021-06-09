@@ -1,4 +1,3 @@
-# Multi-Dimensional Indices
 Hypercomm can map vils over multiple dimensions; it treats specializations of `std::tuple` as _n_-dimensional, where _n_ is the tuple's size. In the following demo program, `locality` uses an `std::tuple<int, int>` as its index type, simulating 2D indices.
 
 ```cpp
