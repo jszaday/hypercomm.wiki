@@ -59,3 +59,11 @@ vil(1, 3)> checking in~!
 vil(2, 3)> checking in~!
 vil(3, 3)> checking in~!
 ```
+
+Note, Hypercomm expects a way to output your index via an `std::ostream` for debugging. You may have to define:
+
+```cpp
+std::ostream& operator<< (std::ostream& stream, const std::tuple<int, int>& idx) {
+  return stream << "(" << std::get<0>(idx) << ", " << std::get<1>(idx) << ")";
+}
+```
