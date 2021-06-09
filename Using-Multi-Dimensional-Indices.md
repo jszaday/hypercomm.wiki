@@ -60,7 +60,7 @@ vil(2, 3)> checking in~!
 vil(3, 3)> checking in~!
 ```
 
-Note, Hypercomm expects a way to output your index via an `std::ostream` for debugging. You may have to define:
+Note, when error-checking is enabled, Hypercomm expects a way to output indices with `std::ostream`. You may have to define:
 
 ```cpp
 std::ostream& operator<< (std::ostream& stream, const std::tuple<int, int>& idx) {
